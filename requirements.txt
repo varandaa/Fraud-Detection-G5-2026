@@ -1,0 +1,9 @@
+# Python 3.13 — versions used to produce the results in the notebooks
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+# to run the notebooks (Jupyter / VS Code kernel)
+ipykernel==7.4.0
